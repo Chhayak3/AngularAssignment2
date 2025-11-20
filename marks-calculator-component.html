@@ -1,0 +1,44 @@
+<h2>Marks-Calculator-Application</h2>
+<h2>Enter marks for 5 subject</h2>
+<div>
+  <label>Subject 1:</label>
+  <input type="number" [(ngModel)]="subject1">
+</div>
+<div>
+  <label>Subject 2:</label>
+  <input [(ngModel)]="subject2">
+</div>
+<div>
+  <label>Subject 3:</label>
+  <input [(ngModel)]="subject3">
+</div>
+<div>
+  <label>Subject 4:</label>
+  <input [(ngModel)]="subject4">
+</div>
+<div>
+  <label>Subject 5:</label>
+  <input [(ngModel)]="subject5">
+</div>
+<button (click)="getTotal()">Total</button>
+<p>Total: {{total}}</p>
+
+
+<!-- <input [(ngModel)]="userName"  placeholder="enter your name">
+<p>Hello,  {{userName}}</p>
+<textarea [(ngModel)]="bio" rows="3" placeholder="Write Your bio...."></textarea>
+<p>Your bio:  {{bio}}</p>
+<label>
+<input type="checkbox" [(ngModel)]="isSubscribed">
+Subscribe my channel</label>
+<p>status:  {{isSubscribed?'Subscribed':'Not Subscribed'}}</p>
+<select [(ngModel)]="selectedCity">
+  <option value="" selected>Select city</option>
+  <option value="Pune">Pune</option>
+  <option value="Mumbai">Mumbai</option>
+  <option value="Dadar">Dadar</option>
+</select>
+<p>You Selected:{{selectedCity}}</p>
+<label>Enter bakground color:</label>
+<input [(ngModel)]="bgColor" placeholder="e.g.blue">
+<div [style.background]="bgColor" style="width: 200px; height: 100px; margin-top: 10px;">Background Changes Dynamically!</div> -->
